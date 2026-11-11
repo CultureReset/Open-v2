@@ -1,3 +1,14 @@
+> **CultureReset fork of [SimonSchubert/Kai](https://github.com/SimonSchubert/Kai).** OpenClaw alternative in your pocket.
+>
+> - **Why it is here:** Reference for a pocket-sized personal assistant, studied alongside OpenClaw.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/SimonSchubert/Kai).
+>
+> The upstream README follows unchanged.
+
+---
+
 # Kai 9000
 
 <img src="https://img.shields.io/badge/Platform-Web-f7df1c?logo=javascript" alt="Web"> <img src="https://img.shields.io/badge/Platform-Android-34a853.svg?logo=android" alt="Android" /> <img src="https://img.shields.io/badge/Platform-iOS-lightgrey.svg?logo=apple" alt="iOS" /> <img src="https://img.shields.io/badge/Platform-Windows/macOS/Linux-e10707.svg?logo=openjdk" alt="Platform JVM" />
