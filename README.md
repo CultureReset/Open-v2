@@ -1,11 +1,19 @@
-> **CultureReset fork of [SimonSchubert/Kai](https://github.com/SimonSchubert/Kai).** OpenClaw alternative in your pocket.
->
-> - **Why it is here:** Reference for a pocket-sized personal assistant, studied alongside OpenClaw.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/SimonSchubert/Kai).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[SimonSchubert/Kai](https://github.com/SimonSchubert/Kai)** (default branch `main`). Upstream describes itself as: OpenClaw alternative in your pocket.
+
+- **Why it is here:** Reference for a pocket-sized personal assistant, studied alongside OpenClaw.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `55658e6` (2026-09-18). Upstream `main` now has 59 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/SimonSchubert/Kai).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `243ddd8` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
